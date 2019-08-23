@@ -1,0 +1,1 @@
+The element "Hours" (in the code as HoursGroup) exists for showing the actual Hours. It's a very small class, only for containing a [TwoDigits](about:clear) object. When created, it asks for the [ImageIndex](about:clear) and the [ImageCount](about:clear).
