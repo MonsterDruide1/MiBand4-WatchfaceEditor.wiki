@@ -3,6 +3,7 @@
 <li>Elements
 <ul>
 <li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Hours">Hours</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Number">Number</a></li>
 </ul>
 </li>
 <li>Properties</li>
