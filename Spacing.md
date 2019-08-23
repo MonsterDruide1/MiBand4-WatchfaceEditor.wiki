@@ -1,0 +1,1 @@
+The property Spacing is used by every element containing a [Number](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Number). It is used to store the spacing between the different images inside of the Number.
