@@ -1,0 +1,1 @@
+The element "Seconds" (in the code as SecondsGroup) exists for showing the actual Seconds. It's a very small class, only for containing a TwoDigits object. When created, it asks for the [ImageIndex](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndex) and the [ImageCount](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImagesCount).
