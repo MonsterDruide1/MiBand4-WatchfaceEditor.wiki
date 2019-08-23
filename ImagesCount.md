@@ -1,0 +1,2 @@
+The property ImagesCount is used by every element. It is used to store the number of images used by this element, for example with [Numbers](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Number): If the Number uses the images from index 0012 to 0021, the [ImageIndex](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndex) would be 12 and the ImageCount 10.
+In the code, sometimes is used ImageCount instead of ImagesCount.
