@@ -1,0 +1,1 @@
+The property Alignment is used by every element containing a [Number](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Number). It is used to store the alignment of the element inside of its container, especially if it is resized.
