@@ -12,5 +12,11 @@
 <ul>
 <li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndex">ImageIndex</a></li>
 <li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImagesCount">ImagesCount</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndexAM">ImageIndexAM</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndexPM">ImageIndexPM</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndexOn">ImageIndexOn</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndexOff">ImageIndexOff</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Alignment">Alignment</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Spacing">Spacing</a></li>
 </ul>
 </ul>
