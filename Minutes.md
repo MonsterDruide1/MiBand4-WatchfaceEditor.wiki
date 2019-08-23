@@ -1,0 +1,1 @@
+The element "Minutes" (in the code as MinutesGroup) exists for showing the actual Minutes. It's a very small class, only for containing a TwoDigits object. When created, it asks for the ImageIndex and the ImageCount.
