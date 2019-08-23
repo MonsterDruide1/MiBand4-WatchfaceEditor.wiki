@@ -1,0 +1,1 @@
+The property ImageIndexPM is only used in [DayAmPm](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/DayAmPm). It is used to store the image displaying the PM-Sign.
