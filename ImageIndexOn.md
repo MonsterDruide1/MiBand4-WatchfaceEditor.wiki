@@ -1,0 +1,1 @@
+The property ImageIndexOn is only used by [Switch](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Switch). It is used to store the image displaying the On-Sign.
