@@ -1,12 +1,13 @@
 <ul>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Home">Home</a></li>
 <li>Elements
 <ul>
-<li>[Hours](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Hours)</li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Hours">Hours</a></li>
 </ul>
 </li>
 <li>Properties</li>
 <ul>
-<li>[ImageIndex](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndex)
-</li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndex">ImageIndex</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImagesCount">ImagesCount</a></li>
 </ul>
 </ul>
