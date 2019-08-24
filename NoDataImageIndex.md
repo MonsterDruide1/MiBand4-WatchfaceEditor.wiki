@@ -1,0 +1,1 @@
+The property NoDataImageIndex is only used by [Pulse](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Pulse). It is used to store the image shown when no data is available for that element, often after a restart of the MiBand.
