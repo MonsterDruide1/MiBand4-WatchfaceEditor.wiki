@@ -1,0 +1,1 @@
+The property SuffixImageIndex is only used by [Distance](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Distance). It is used to store the image shown after the data of that element, in Distance to show the unit (km).
