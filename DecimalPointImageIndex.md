@@ -1,0 +1,1 @@
+The property DecimalPointImageIndex is only used by [Distance](https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Distance). It is used to store the image shown to separate the whole numbers from the decimal numbers.
