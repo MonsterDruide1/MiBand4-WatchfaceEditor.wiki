@@ -18,5 +18,13 @@
 <li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/ImageIndexOff">ImageIndexOff</a></li>
 <li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Alignment">Alignment</a></li>
 <li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Spacing">Spacing</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/DelimiterImageIndex">DelimiterImageIndex</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/NoDataImageIndex">NoDataImageIndex</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/TwoDigitsMonth">TwoDigitsMonth</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/TwoDigitsDay">TwoDigitsDay</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/SuffixImageIndex">SuffixImageIndex</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/DecimalPointImageIndex">DecimalPointImageIndex</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/BoxWidth">BoxWidth</a></li>
+<li><a href="https://github.com/MonsterDruide1/MiBand4-WatchfaceEditor/wiki/Order">Order</a></li>
 </ul>
 </ul>
